@@ -1,0 +1,17 @@
+{
+    "id": 3,
+    "type": "generation",
+    "complexity": "highly-nested-multimodal",
+    "name": "Weather Report Extended v2",
+    "content": "London (Coordinates: 51.5074° N, 0.1278° W, Elev: 15m) current observation at 22:45 UTC: Temp is 15°C (59°F) but feels like 13.5°C due to a 22 km/h North-West wind with gusts up to 35 km/h. Humidity stands at 60%, UV Index is 1 (Low), and visibility is 10km under a 'Mostly Cloudy' sky with light intermittent drizzle. Air Quality Index (AQI) is 42 (Good, main pollutant: PM2.5). The 5-day outlook begins tomorrow with an active yellow warning for heavy rain (precipitation probability 85%, expected accumulation 15mm, wind shifts to SW), followed by a gradual clearing trend over the weekend where temperatures will peak at 21°C on Sunday with clear skies, before dropping back to a historical average of 14°C by Tuesday.",
+    "expected_keys": [
+        "location_metadata",
+        "current_metrics",
+        "wind_profile",
+        "air_quality_indices",
+        "alerts_and_warnings",
+        "five_day_forecast_array"
+    ],
+    "input": "Natural Language",
+    "output": "Structured Data"
+}

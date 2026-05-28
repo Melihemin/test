@@ -1,0 +1,10 @@
+ {
+    "id": 2,
+    "type": "conversion",
+    "complexity": "nested",
+    "name": "Nested Product Conversion",
+    "content": "{\"product\": {\"id\": \"P123\", \"info\": {\"brand\": \"Apple\", \"model\": \"Mac Mini M4\"}, \"price\": 599}}",
+    "expected_keys": ["product", "id", "info", "brand", "model", "price"],
+    "input": "Json format",
+    "output": "Structured Data"
+}
